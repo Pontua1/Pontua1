@@ -1,7 +1,5 @@
 ## Hugo Pontual
 
-- 🌱 I’m currently learning about Python, SQL and Machine Learning.
-
 **`Developer`**
 **`Data Science and AI - UFPB`**
 
